@@ -6,7 +6,7 @@ I design and build backend systems for fintech and streaming platforms, with 4+ 
 
 ## What I work with
 
-- **Languages:** TypeScript, JavaScript, Python (fundamentals)
+- **Languages:** TypeScript, JavaScript, Python
 - **Backend:** Node.js, Express, microservices, Python, Fast-api
 - **Data and messaging:** PostgreSQL, MongoDB, Cassandra, Kafka, RabbitMQ, Redis, OpenSearch
 - **Infrastructure:** Docker, Kubernetes, AWS, Git, CI/CD
