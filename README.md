@@ -17,7 +17,7 @@ I design and build backend systems for fintech and streaming platforms, with 4+ 
 ## What I'm building
 
 - **A large multi-tenant system:** microservices for users, workspaces, CRM, finance, HR and inventory, with tenant isolation, event-driven messaging and searchable audit logs.
-- **Fintech systems:** payment, card and banking integrations, including maker/checker approval workflows and secure financial APIs.
+- **Fintech systems:** payment, card and banking integrations, including workflows and secure financial APIs.
 - **Automation:** Microsoft 365 and workflow automation, including tooling that audits which AI apps have access to a tenant.
 
 ## What I'm learning
